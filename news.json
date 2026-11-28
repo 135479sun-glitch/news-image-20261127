@@ -1,0 +1,607 @@
+{
+ "chips": [
+  [
+   "Europe",
+   8
+  ],
+  [
+   "Middle East",
+   6
+  ],
+  [
+   "North America",
+   6
+  ],
+  [
+   "East & SE Asia",
+   7
+  ],
+  [
+   "South Asia",
+   2
+  ],
+  [
+   "Africa",
+   4
+  ],
+  [
+   "Latin America",
+   3
+  ],
+  [
+   "Oceania",
+   2
+  ],
+  [
+   "Global",
+   2
+  ]
+ ],
+ "date": "2026-11-27",
+ "datecheck": "NOT 27 NOVEMBER — left out on purpose: Gaza '10 killed' (26 Nov); Jazan refinery strike (26 Nov); Kuwait drone attack (26 Nov); US Q3 GDP 4.3% / PCE 3.8% (25 Nov); Tokyo CPI (23:30 UTC 26 Nov); NFL Thanksgiving games (26 Nov); Macy's parade postponement (announced 25 Nov); DRC Ebola 12,021 cases (26 Nov); Pacific Archer disabling (26 Nov; announced 27 Nov). NOT YET: Hormuz tanker verification; EU budget/Ukraine loan retry (17–18 Dec); BoJ decision (17–18 Dec); Fed decision (9 Dec).",
+ "featured": [
+  {
+   "block": "EARLY FRIDAY",
+   "display": "No deal in Brussels on the €45bn loan or €1.6tn budget; 24 of 27 backed it. Retry 17–18 Dec.",
+   "dx": 4,
+   "dy": -6,
+   "headline": "EU LEAVES €45BN UKRAINE LOAN UNFUNDED",
+   "label": "OFFICIAL",
+   "lat": 50.85,
+   "lon": 4.35,
+   "num": 1,
+   "place": "BRUSSELS",
+   "pool": "P06",
+   "region": "Europe",
+   "sources": [
+    "Associated Press",
+    "Reuters"
+   ],
+   "summary": "EU leaders end their Brussels summit with no agreement on the €45bn loan for Ukraine in 2027 or the €1.6tn 2028–34 budget; 24 of 27 backed the loan; retry 17–18 December.",
+   "time": "",
+   "why": "Ukraine's 2027 financing is unresolved — Kyiv waits a month for another chance."
+  },
+  {
+   "block": "OVERNIGHT",
+   "display": "Beijing pledges a stabilisation fund; CSI Semiconductor +17.6%, its biggest one-day gain ever.",
+   "dx": -6,
+   "dy": -10,
+   "headline": "CHINA'S CHIP INDEX JUMPS 17.6% IN A DAY",
+   "label": "OFFICIAL",
+   "lat": 39.9,
+   "lon": 116.41,
+   "num": 2,
+   "place": "BEIJING",
+   "pool": "P20",
+   "region": "East & SE Asia",
+   "sources": [
+    "Xinhua News Agency",
+    "CNBC"
+   ],
+   "summary": "Beijing pledges a state market-stabilisation fund; the CSI Semiconductor index posts its biggest one-day gain on record, +17.6%; STAR 50 +15%, Shanghai +3.73% on turnover up 52%.",
+   "time": "04:25",
+   "why": "The 'national team' is back — state money, not earnings, drove Asia's biggest rally."
+  },
+  {
+   "block": "EVENING",
+   "display": "S&P +1.60% to 7,297.49, Nasdaq +2.31%, Dow +1.18% to 50,774.94; the week ends S&P +5.6%.",
+   "dx": 0,
+   "dy": -12,
+   "headline": "DOW TOPS 50,000 IN BEST WEEK SINCE 2008",
+   "label": "OFFICIAL",
+   "lat": 40.71,
+   "lon": -74.01,
+   "num": 3,
+   "place": "NEW YORK",
+   "pool": "P19",
+   "region": "North America",
+   "sources": [
+    "CNBC",
+    "Associated Press"
+   ],
+   "summary": "S&P +1.60% to 7,297.49, Nasdaq +2.31% to 24,129.50, Dow +1.18% to 50,774.94 in a half-day session; the week ends S&P +5.6%, the best Thanksgiving week since 2008, led by chips — SanDisk +16%.",
+   "time": "18:00",
+   "why": "The chip rebound leads the rally; the market now prices a near-certain December Fed hike."
+  },
+  {
+   "block": "OVERNIGHT",
+   "dx": -6,
+   "dy": 0,
+   "headline": "HUNG PARLIAMENT — ONE SEAT SHORT",
+   "label": "OFFICIAL",
+   "lat": -41.29,
+   "lon": 174.78,
+   "num": 4,
+   "place": "WELLINGTON",
+   "pool": "P32",
+   "region": "Oceania",
+   "short": "Luxon's coalition wins 65 of 130 seats — one short.",
+   "sources": [
+    "Associated Press",
+    "Reuters"
+   ],
+   "summary": "Final count: Luxon's coalition wins 65 of 130 seats — one short of a majority; newcomer Opportunity Party wins 7 seats and holds the balance of power, though Labour won the larger vote share.",
+   "time": "05:00"
+  },
+  {
+   "block": "MORNING",
+   "dx": 0,
+   "dy": -8,
+   "headline": "155 DRONES IN ONE NIGHT",
+   "label": "REPORTED",
+   "lat": 47.84,
+   "lon": 35.14,
+   "num": 5,
+   "place": "ZAPORIZHZHIA",
+   "pool": "P01",
+   "region": "Europe",
+   "short": "Russia launches 155 drones; Ukraine downs 110.",
+   "sources": [
+    "Kyiv Post",
+    "Ukraine Air Force"
+   ],
+   "summary": "Russia launches 155 drones overnight incl. 83 jet Shaheds; Ukraine downs 110; a strike in Zaporizhzhia kills 1 and injures 16; outages in 6 regions.",
+   "time": "10:40"
+  },
+  {
+   "block": "MORNING",
+   "dx": -12,
+   "dy": 6,
+   "headline": "HACKERS BREACH AIR FORCE CLOUD",
+   "label": "REPORTED",
+   "lat": 38.91,
+   "lon": -77.04,
+   "num": 6,
+   "place": "WASHINGTON DC",
+   "pool": "P49",
+   "region": "North America",
+   "short": "Hackers breach the Air Force's Cloud One platform.",
+   "sources": [
+    "Reuters"
+   ],
+   "summary": "Hackers breach the US Air Force's Cloud One platform, reaching the control plane over personnel, pay, logistics and air-defence data; Cyber Command called in. Reuters could not establish who did it or the full scope.",
+   "time": "11:02"
+  },
+  {
+   "block": "AFTERNOON",
+   "dx": 8,
+   "dy": -10,
+   "headline": "TEHRAN VOWS TO BREAK THE BLOCKADE",
+   "label": "OFFICIAL",
+   "lat": 35.69,
+   "lon": 51.39,
+   "num": 7,
+   "place": "TEHRAN",
+   "pool": "P09",
+   "region": "Middle East",
+   "short": "Iran vows to break the US blockade and keep Hormuz shut.",
+   "sources": [
+    "Reuters",
+    "Associated Press"
+   ],
+   "summary": "Iran vows to break the US blockade and keep the Strait of Hormuz shut; IRGC Aerospace chief warns of military action 'from the air and sea'.",
+   "time": ""
+  },
+  {
+   "block": "AFTERNOON",
+   "dx": 10,
+   "dy": 6,
+   "headline": "CULT LEADER GUILTY OVER 123 DEATHS",
+   "label": "OFFICIAL",
+   "lat": -4.05,
+   "lon": 39.67,
+   "num": 8,
+   "place": "MOMBASA",
+   "pool": "P43",
+   "region": "Africa",
+   "short": "Mombasa court convicts Mackenzie over 123 cult deaths.",
+   "sources": [
+    "Reuters",
+    "Associated Press"
+   ],
+   "summary": "Mombasa court convicts Paul Mackenzie of manslaughter for 123 followers' deaths in the Shakahola starvation cult; 429 bodies were exhumed; he is already serving 200 years for murdering nearly 200 children.",
+   "time": ""
+  },
+  {
+   "block": "AFTERNOON",
+   "dx": -13,
+   "dy": -4,
+   "headline": "AFRICA'S FIRST mRNA EBOLA TRIAL",
+   "label": "OFFICIAL",
+   "lat": 0.35,
+   "lon": 32.58,
+   "num": 9,
+   "place": "KAMPALA",
+   "pool": "P41",
+   "region": "Africa",
+   "short": "Uganda launches Africa's first mRNA Ebola trial.",
+   "sources": [
+    "Reuters",
+    "UVRI"
+   ],
+   "summary": "Uganda launches Africa's first clinical trial of an mRNA vaccine against Bundibugyo Ebola — the strain behind the DRC outbreak, now the second-largest on record; first trial to test children aged 1+; 224 volunteers.",
+   "time": "16:09"
+  },
+  {
+   "block": "AFTERNOON",
+   "dx": -10,
+   "dy": 9,
+   "headline": "HUNGER TO WORSEN IN 16 HOTSPOTS",
+   "label": "OFFICIAL",
+   "lat": 41.9,
+   "lon": 12.5,
+   "num": 10,
+   "place": "ROME",
+   "pool": "P18",
+   "region": "Global",
+   "short": "FAO/WFP: hunger to worsen in 16 hotspots.",
+   "sources": [
+    "World Food Programme",
+    "Reuters"
+   ],
+   "summary": "FAO/WFP warn acute food insecurity will worsen in 16 hotspots (up from 13); famine risk in 13 areas of North Darfur and South Kordofan; 19.5m Sudanese (41%) in crisis-level hunger or worse.",
+   "time": ""
+  },
+  {
+   "block": "AFTERNOON",
+   "dx": 0,
+   "dy": 10,
+   "headline": "GAZA: ONE KILLED AS CEASEFIRE FRAYS",
+   "label": "REPORTED",
+   "lat": 31.5,
+   "lon": 34.47,
+   "num": 11,
+   "place": "GAZA CITY",
+   "pool": "P12",
+   "region": "Middle East",
+   "short": "Israeli strikes kill 1 as the ceasefire frays.",
+   "sources": [
+    "Palestinian News Network"
+   ],
+   "summary": "Israeli strikes kill 1 across Gaza; the IDF says it killed 4 Hamas operatives planning attacks. Palestinian factions appeal to the Board of Peace over repeated ceasefire breaches; 1,705 killed since the ceasefire began 11 Oct 2025.",
+   "time": ""
+  },
+  {
+   "block": "EVENING",
+   "dx": 8,
+   "dy": 6,
+   "headline": "BANNED BLACKWELL CHIPS IN SHANGHAI",
+   "label": "REPORTED",
+   "lat": 31.23,
+   "lon": 121.47,
+   "num": 12,
+   "place": "SHANGHAI",
+   "pool": "P26",
+   "region": "East & SE Asia",
+   "short": "Banned Nvidia Blackwell racks traced to Shanghai.",
+   "sources": [
+    "Bloomberg"
+   ],
+   "summary": "Bloomberg traces banned Nvidia Blackwell racks to a Shanghai data centre linked to the Megaspeed scandal; a GB300 rack was pledged for a ¥96m loan. Bloomberg stresses NO evidence Megaspeed diverted the hardware.",
+   "time": "19:45"
+  },
+  {
+   "block": "EVENING",
+   "dx": 13,
+   "dy": 4,
+   "headline": "500,000 STILL DARK ON BLACK FRIDAY",
+   "label": "OFFICIAL",
+   "lat": 38.94,
+   "lon": -74.91,
+   "num": 13,
+   "place": "CAPE MAY",
+   "pool": "P48",
+   "region": "North America",
+   "short": "500,000 still without power on Black Friday.",
+   "sources": [
+    "National Weather Service",
+    "USA Today"
+   ],
+   "summary": "The Thanksgiving nor'easter keeps 500,000+ without power into Friday afternoon (peak 900,000+); record tides above Hurricane Sandy levels in parts of New Jersey; the Macy's parade is postponed for the first time in ~100 years.",
+   "time": ""
+  }
+ ],
+ "kicker": "FRIDAY 27 NOVEMBER 2026 · THE DAY'S NEWS, HOUR BY HOUR",
+ "legend": "HOW SURE:  OFFICIAL — an authority's own word  ·  REPORTED — reported by outlets  ·  CLAIM — one side says it",
+ "numbers": [
+  {
+   "label": "CSI Semiconductor one-day gain",
+   "value": "17.6%"
+  },
+  {
+   "label": "drones launched overnight, 110 downed",
+   "value": "155"
+  },
+  {
+   "label": "Sudanese in crisis-level hunger",
+   "value": "19.5m"
+  },
+  {
+   "label": "deaths — Mackenzie convicted",
+   "value": "123"
+  },
+  {
+   "label": "NZ seats — one short of a majority",
+   "value": "65/130"
+  },
+  {
+   "label": "Ukraine loan left unfunded",
+   "value": "€45bn"
+  }
+ ],
+ "secondary": [
+  {
+   "full": "Ukraine hits Yefremov Iskander-fuel plant in Tula; large fire; also hits Buk-M3 and command posts.",
+   "headline": "Ukraine hits Yefremov plant",
+   "label": "CLAIM",
+   "num": 1,
+   "pool": "P02",
+   "region": "Europe",
+   "source": "Ukraine General Staff"
+  },
+  {
+   "full": "Estonia scrambles NATO jets after a drone air-threat warning in six regions; third Baltic scare in November.",
+   "headline": "Estonia scrambles NATO jets",
+   "label": "OFFICIAL",
+   "num": 2,
+   "pool": "P03",
+   "region": "Europe",
+   "source": "Estonian Defence Forces"
+  },
+  {
+   "full": "Macron and Merz warn Europe must not abandon Ukraine; Merz says security guarantees similar to NATO Article 5 are agreed.",
+   "headline": "Macron, Merz back Ukraine",
+   "label": "OFFICIAL",
+   "num": 3,
+   "pool": "P05",
+   "region": "Europe",
+   "source": "Leaders' statements"
+  },
+  {
+   "full": "STOXX 600 +1.08% to 643.84; DAX +0.90%; FTSE 100 +0.84%; ASML +4.6%, Rheinmetall +4.6%.",
+   "headline": "STOXX 600 +1.08% to 643.84",
+   "label": "OFFICIAL",
+   "num": 4,
+   "pool": "P24",
+   "region": "Europe",
+   "source": "Exchange closes"
+  },
+  {
+   "full": "Nearly 100 Labour MPs sign a letter opposing new drilling at the Rosebank oilfield, in an open split for PM Burnham.",
+   "headline": "Labour MPs oppose Rosebank",
+   "label": "REPORTED",
+   "num": 5,
+   "pool": "P51",
+   "region": "Europe",
+   "source": "The Times / The Guardian"
+  },
+  {
+   "full": "Peter Gabriel releases 'o\\i', a 13-track companion to 'i/o', completing the 25-track project begun in 2023.",
+   "headline": "Peter Gabriel releases 'o\\i'",
+   "label": "OFFICIAL",
+   "num": 6,
+   "pool": "P57",
+   "region": "Europe",
+   "source": "petergabriel.com"
+  },
+  {
+   "full": "CENTCOM announces a US aircraft disabled the blockade-runner Pacific Archer in the Gulf of Oman (strike 26 Nov); 158 ships redirected since July.",
+   "headline": "US disables Pacific Archer",
+   "label": "OFFICIAL",
+   "num": 7,
+   "pool": "P08",
+   "region": "Middle East",
+   "source": "US Central Command"
+  },
+  {
+   "full": "IRGC claims a tanker hit a naval mine and exploded north of Al Ghanam Island; no vessel name, no UKMTO/CENTCOM confirmation.",
+   "headline": "IRGC claims tanker hit mine",
+   "label": "CLAIM",
+   "num": 8,
+   "pool": "P10",
+   "region": "Middle East",
+   "source": "IRGC Navy"
+  },
+  {
+   "full": "Houthi-claimed Saudi strike on a cinema in Turbah, Taiz, kills at least 11 incl. children, per the Houthi Health Ministry; AP could not verify.",
+   "headline": "Houthi: cinema strike kills 11",
+   "label": "CLAIM",
+   "num": 9,
+   "pool": "P13",
+   "region": "Middle East",
+   "source": "Houthi Health Ministry"
+  },
+  {
+   "full": "IDF strikes a Hezbollah Radwan Force camp in the Western Beqaa and targets across south Lebanon; Lebanese media report phosphorus shells.",
+   "headline": "IDF strikes Hezbollah camp",
+   "label": "OFFICIAL",
+   "num": 10,
+   "pool": "P15",
+   "region": "Middle East",
+   "source": "Israel Defense Forces"
+  },
+  {
+   "full": "US Black Friday online sales on track to top $13bn (Adobe: $9.7bn by 6:30 p.m. ET, +12.8%); Salesforce projects $83bn worldwide.",
+   "headline": "Black Friday sales top $13bn",
+   "label": "REPORTED",
+   "num": 11,
+   "pool": "P25",
+   "region": "North America",
+   "source": "Adobe Analytics"
+  },
+  {
+   "full": "Steelers crush Broncos 27–5 in their first game since releasing Aaron Rodgers; two defensive touchdowns.",
+   "headline": "Steelers crush Broncos 27–5",
+   "label": "OFFICIAL",
+   "num": 12,
+   "pool": "P60",
+   "region": "North America",
+   "source": "National Football League"
+  },
+  {
+   "full": "US women thrash El Salvador 8–0 to book a 2027 World Cup place; Sanchez hat trick in 6 min 43 sec, believed the fastest in USWNT history.",
+   "headline": "US women thrash El Salvador 8–0",
+   "label": "OFFICIAL",
+   "num": 13,
+   "pool": "P61",
+   "region": "North America",
+   "source": "U.S. Soccer"
+  },
+  {
+   "full": "Kospi +4.34%, Kosdaq +8.13%, Nikkei +2.11% to 58,711, Hang Seng +2.11%, Shenzhen +7.24%; Nifty the only faller (−1.07%).",
+   "headline": "Kospi +4.34%, Kosdaq +8.13%",
+   "label": "OFFICIAL",
+   "num": 14,
+   "pool": "P21",
+   "region": "East & SE Asia",
+   "source": "Exchange closes"
+  },
+  {
+   "full": "Seoul weighs expanding its stock-market stabilisation fund to ₩20–40 trillion (from ₩10.76tn); it has bought nothing yet — the rally is pure expectation.",
+   "headline": "Seoul weighs ₩20–40tn fund",
+   "label": "REPORTED",
+   "num": 15,
+   "pool": "P22",
+   "region": "East & SE Asia",
+   "source": "Reuters"
+  },
+  {
+   "full": "All 13 recovered Pongkor miners identified and returned to families; 13 more remain trapped ~100 m down as rain halts the search (flood 23 Nov).",
+   "headline": "13 Pongkor miners identified",
+   "label": "OFFICIAL",
+   "num": 16,
+   "pool": "P36",
+   "region": "East & SE Asia",
+   "source": "West Java Police"
+  },
+  {
+   "full": "China lodges a solemn protest over Japanese vessels near the Diaoyu/Senkaku Islands and urges faster destruction of abandoned chemical weapons.",
+   "headline": "China raps Japan on Diaoyu",
+   "label": "OFFICIAL",
+   "num": 17,
+   "pool": "P37",
+   "region": "East & SE Asia",
+   "source": "Chinese Foreign Ministry"
+  },
+  {
+   "full": "South Korea repatriates a North Korean fishing boat with 6 of its 7 crew; one crewman opts to remain in the South.",
+   "headline": "S. Korea returns NK boat",
+   "label": "OFFICIAL",
+   "num": 18,
+   "pool": "P40",
+   "region": "East & SE Asia",
+   "source": "Unification Ministry"
+  },
+  {
+   "full": "Cabinet approves a bill to expand the Lok Sabha by 50% by 2029 and accelerate the one-third women's reservation.",
+   "headline": "India backs bigger Lok Sabha",
+   "label": "REPORTED",
+   "num": 19,
+   "pool": "P38",
+   "region": "South Asia",
+   "source": "Reuters"
+  },
+  {
+   "full": "Reserve Bank of India will cut the minimum daily cash-reserve maintenance to 90% from 99%, effective the fortnight from 1 Dec.",
+   "headline": "RBI eases cash-reserve rule",
+   "label": "OFFICIAL",
+   "num": 20,
+   "pool": "P39",
+   "region": "South Asia",
+   "source": "Reserve Bank of India"
+  },
+  {
+   "full": "Rights group reports 14 killed in three days of RSF attacks in East Darfur and West Kordofan; army says it repelled an assault on Jabra al-Sheikh.",
+   "headline": "RSF attacks kill 14",
+   "label": "REPORTED",
+   "num": 21,
+   "pool": "P17",
+   "region": "Africa",
+   "source": "Sudan Human Rights Observatory"
+  },
+  {
+   "full": "Uganda will begin withdrawing from Lubero, North Kivu, within two weeks, handing security to Congolese forces, ending a deployment since Jan 2025.",
+   "headline": "Uganda leaves Lubero",
+   "label": "OFFICIAL",
+   "num": 22,
+   "pool": "P42",
+   "region": "Africa",
+   "source": "Uganda People's Defence Forces"
+  },
+  {
+   "full": "Mexico files a formal complaint with the US after the DEA published hotlines for tips on organised crime inside Mexican territory.",
+   "headline": "Mexico complains over DEA hotlines",
+   "label": "OFFICIAL",
+   "num": 23,
+   "pool": "P45",
+   "region": "Latin America",
+   "source": "Sheinbaum"
+  },
+  {
+   "full": "Ex-army chief Óscar Izurieta sentenced to 5 years and 1 day for money laundering tied to secret military 'reserved expenses' (Milicogate).",
+   "headline": "Ex-army chief Izurieta jailed",
+   "label": "OFFICIAL",
+   "num": 24,
+   "pool": "P46",
+   "region": "Latin America",
+   "source": "Santiago court"
+  },
+  {
+   "full": "Lula is set to appoint VP Geraldo Alckmin to head a new Public Security Ministry, sources say; flagship of his fourth term from January.",
+   "headline": "Lula to tap Alckmin for security",
+   "label": "REPORTED",
+   "num": 25,
+   "pool": "P47",
+   "region": "Latin America",
+   "source": "Reuters"
+  },
+  {
+   "full": "Parliament passes a gas reservation law: LNG exporters must supply up to 20% of export volumes domestically from 2028; WA exempt.",
+   "headline": "Australia gas reserve law",
+   "label": "OFFICIAL",
+   "num": 26,
+   "pool": "P33",
+   "region": "Oceania",
+   "source": "Australian Government"
+  },
+  {
+   "full": "Gold rebounds ~2–3% to ~$3,649–3,669/oz off a 15-month low; silver +9.1% to $43.70; WTI $83.08; Brent ~$90.84.",
+   "headline": "Gold rebounds to ~$3,649/oz",
+   "label": "OFFICIAL",
+   "num": 27,
+   "pool": "P27",
+   "region": "Global",
+   "source": "Market prices"
+  }
+ ],
+ "sources": "SOURCES — Associated Press · Reuters · BBC News · Al Jazeera · Bloomberg · The Guardian · CNN · CNBC · Agence France-Presse · Politico · Kyiv Post · Xinhua News Agency · European Council · US Central Command · Israel Defense Forces · World Food Programme · Food and Agriculture Organization · New Zealand Electoral Commission · Australian Government · Uganda People's Defence Forces · Uganda Virus Research Institute · Sudan Human Rights Observatory · Reserve Bank of India · National Weather Service · USA Today · U.S. Soccer · National Football League · Adobe Analytics · Salesforce · Palestinian News Network · West Java Police · South Korean Unification Ministry · Chinese Foreign Ministry · Estonian Defence Forces · The Times · petergabriel.com · Ukraine General Staff · Ukraine Air Force · IRGC Navy · Houthi Health Ministry · President Claudia Sheinbaum · Santiago court · Exchange closes · Market prices · Leaders' statements..",
+ "spec": "40 STORIES · 9 REGIONS · EVERY ONE DATED FRIDAY 27 NOVEMBER 2026",
+ "subhead": "EU leaves Ukraine's €45bn loan unfunded · Beijing's chip index jumps 17.6% · Wall Street's best Thanksgiving week since 2008",
+ "timeline": [
+  {
+   "label": "Beijing pledges stabilisation fund",
+   "time": "04:25"
+  },
+  {
+   "label": "Ukraine hits Yefremov plant",
+   "time": "09:07"
+  },
+  {
+   "label": "Cloud One breach revealed",
+   "time": "11:02"
+  },
+  {
+   "label": "Turbah cinema strike claimed",
+   "time": "15:51"
+  },
+  {
+   "label": "US markets close at records",
+   "time": "18:00"
+  },
+  {
+   "label": "Blackwell chips traced to Shanghai",
+   "time": "19:45"
+  }
+ ],
+ "title": "FRIDAY, HOUR BY HOUR"
+}
